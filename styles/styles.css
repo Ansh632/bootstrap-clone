@@ -276,3 +276,309 @@ flex-basis:32%;
 flex-basis: 66%;
 }
 
+
+/* ==========================================
+   RESPONSIVE DESIGN
+   ========================================== */
+
+/* Tablets and smaller laptops */
+@media (max-width: 1024px) {
+
+  .container {
+    width: 94%;
+  }
+
+  .py-160 {
+    padding-top: 10rem;
+    padding-bottom: 10rem;
+  }
+
+  .branding-toggle h1 {
+    font-size: 9rem;
+  }
+
+  .layout-control {
+    flex-wrap: wrap;
+  }
+
+  .box-1,
+  .box-2 {
+    flex-basis: 100%;
+  }
+
+  .stats-section {
+    flex-wrap: wrap;
+  }
+
+  .stats-box {
+    flex: 1 1 30%;
+  }
+
+  .menu-item {
+    gap: 3rem;
+  }
+
+  .menu-item .btn-design {
+    font-size: 2.4rem;
+  }
+
+  .row-holder {
+    flex-wrap: wrap;
+  }
+
+  .team-card {
+    flex: 1 1 calc(50% - 3.2rem);
+  }
+
+  .spacer {
+    min-height: 40vh;
+  }
+}
+
+
+/* Mobile devices */
+@media (max-width: 600px) {
+
+  html {
+    font-size: 56.25%;
+  }
+
+  .container {
+    width: 100%;
+    padding-left: 1.6rem;
+    padding-right: 1.6rem;
+  }
+
+  header {
+    padding: 1.8rem 0;
+  }
+
+  .logo img {
+    max-width: 14rem;
+    height: auto;
+  }
+
+  .menu-toggle {
+    width: 4.5rem;
+    height: 4.5rem;
+  }
+
+  .menu-toggle svg {
+    width: 4rem;
+    height: 2.6rem;
+  }
+
+  .hero-section {
+    min-height: 70rem;
+    height: 85vh;
+  }
+
+  .hero-main {
+    gap: 2.4rem;
+    padding-bottom: 3rem;
+  }
+
+  .hero-content {
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .hero-content > img {
+    width: 2.8rem;
+    height: 2.8rem;
+    flex-shrink: 0;
+  }
+
+  .hero-content p {
+    font-size: 1.5rem;
+  }
+
+  .branding-toggle {
+    align-items: center;
+    flex-wrap: wrap;
+  }
+
+  .branding-toggle h1 {
+    font-size: clamp(4.8rem, 15vw, 7.2rem);
+    overflow-wrap: anywhere;
+  }
+
+  .arrow-btn {
+    width: 5.5rem;
+    height: 5.5rem;
+    flex-shrink: 0;
+  }
+
+  .icon-circle {
+    width: 4rem;
+    height: 4rem;
+  }
+
+  .py-160 {
+    padding-top: 7rem;
+    padding-bottom: 7rem;
+  }
+
+  .row-holder,
+  .layout-control {
+    flex-direction: column;
+    width: 100%;
+    gap: 2.4rem;
+  }
+
+  .box-1,
+  .box-2,
+  .stats-intro,
+  .stats-box,
+  .flex-1,
+  .flex-2 {
+    width: 100%;
+    flex-basis: 100%;
+  }
+
+  .stats-intro {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  h1 {
+    font-size: clamp(3.2rem, 9vw, 4.8rem);
+  }
+
+  h2 {
+    font-size: 3rem;
+  }
+
+  h3 {
+    font-size: 2.4rem;
+  }
+
+  p {
+    font-size: 1.6rem;
+  }
+
+  .stats-section {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .stats-box {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .link-btn {
+    width: 100%;
+    max-width: 32rem;
+    padding: 1.8rem 6rem 1.8rem 2.4rem;
+    justify-content: flex-start;
+  }
+
+  .containerz {
+    padding: 1rem 0;
+  }
+
+  .slider {
+    gap: 1.2rem;
+  }
+
+  .box {
+    width: min(78vw, 30rem);
+  }
+
+  .menu {
+    width: 100%;
+  }
+
+  .menu-item-wrapper {
+    padding: 2rem 0;
+  }
+
+  .menu-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .menu-item .btn-design {
+    white-space: normal;
+    text-align: left;
+    font-size: 2.2rem;
+  }
+
+  .viewver,
+  .viewver img,
+  #mainImg {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .why-choose-us .box-2 > .row-holder,
+  .Testimonial-section .box-3 > .row-holder,
+  .pricing .row-holder {
+    flex-direction: column;
+  }
+
+  .why-choose-us .box-2 > .row-holder > div,
+  .Testimonial-section .box-3 > .row-holder > div,
+  .pricing .row-holder > div {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .padding-all-30 {
+    padding: 2.4rem;
+  }
+
+  .gap-94 {
+    gap: 3.5rem;
+  }
+
+  .team-members,
+  .featured-team {
+    flex-direction: column;
+  }
+
+  .team-card {
+    width: 100%;
+    flex: 1 1 100%;
+    padding: 0;
+  }
+
+  .team-card img {
+    width: 100%;
+    height: auto;
+  }
+
+  .spacer {
+    min-height: 15vh;
+  }
+}
+
+
+/* Small phones */
+@media (max-width: 380px) {
+
+  .branding-toggle h1 {
+    font-size: 4.6rem;
+  }
+
+  .hero-section {
+    min-height: 62rem;
+  }
+
+  .circle-tag {
+    width: 3.6rem;
+    height: 3.6rem;
+    flex-shrink: 0;
+  }
+
+  .link-btn {
+    max-width: 100%;
+  }
+
+  .box {
+    width: 82vw;
+  }
+}
